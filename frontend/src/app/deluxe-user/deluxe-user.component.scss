@@ -37,11 +37,20 @@
   }
 
   .btn-become-member {
+    white-space: nowrap;
     width: min-content;
   }
 
   @media screen and (max-width: 768px) {
     grid-template-columns: 1fr;
+    
+    .btn-become-member {
+      font-size: 0.875rem;
+      min-width: max-content;
+      padding: 8px 20px;
+      white-space: nowrap !important;
+      width: auto;
+    }
   }
 }
 
